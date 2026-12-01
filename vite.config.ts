@@ -6,6 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Rutas relativas para que funcione en GitHub Pages (/pagina-prueba.exe/)
+    base: './',
     plugins: [
       react(),
       tailwindcss(),
