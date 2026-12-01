@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  --inst-primary: #10243E;
+  --inst-primary-hover: #19355A;
+  --inst-primary-subtle: #EDF1F7;
+  --inst-secondary: #6B1D2F;
+  --inst-secondary-subtle: #F9EFF1;
+  --inst-accent: #A88438;
+  --inst-accent-subtle: #FBF6EA;
+  --inst-canvas: #F5F6F8;
+  --inst-surface: #FFFFFF;
+  --inst-border: #DCE1E8;
+  --inst-ink: #111827;
+  --inst-muted: #526074;
+}
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--inst-canvas);
+    color: var(--inst-ink);
+  }
+
+  h1, h2, .font-serif-institutional {
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+
+  .font-mono-tabular {
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Focus visibility for WCAG AA keyboard accessibility */
+*:focus-visible {
+  outline: 2px solid var(--inst-primary);
+  outline-offset: 2px;
+}
+
+/* Print optimization for official MINEDUC Boleta de Calificaciones */
+@media print {
+  @page {
+    size: letter portrait;
+    margin: 1.2cm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-document {
+    border: none !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+
+  table {
+    page-break-inside: auto;
+  }
+
+  tr {
+    page-break-inside: avoid;
+    page-break-after: auto;
+  }
+}

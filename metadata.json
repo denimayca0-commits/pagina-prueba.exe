@@ -1,0 +1,6 @@
+{
+  "name": "Sistema Académico Institucional — Colegio San Rafael",
+  "description": "Plataforma integral de gestión académica, control de calificaciones MINEDUC, asistencia y registro escolar para establecimientos educativos privados en Guatemala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
